@@ -17,8 +17,10 @@ The app supports:
 
 ## 🔗 Author Information
 
-- **[Yakov Aluph](https://github.com/YakovAluph)** – *Senior Developer*  
+- **[Yakov Aluph](https://github.com/YakovAluph)** – *Founder - Senior Developer*  
 - **[Professor Ashok Krishnamurthy](https://github.com/ashokkrish)** – *Supervisor*
+- **[Jacie-B](https://github.com/jacie-b)** - *Assistant Code Organizer*
+- **[Anna-C](https://github.com/AnnaChmurzynskii)** - *Geophysics data anaylsis tester*
 
 ## 💻 How to Use
 
