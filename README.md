@@ -7,7 +7,7 @@ This interactive Shiny web application allows users to upload geospatial dataset
 The app supports:
 - Multiple variogram models (Spherical, Exponential, Gaussian, Matern)
 - Real-time interactive mapping with leaflet
-- Cross-validation with downloadable results (In file version 0.5 only until further notice)
+- Cross-validation with downloadable results (ITS BACK in file version 0.9.7!)
 - Automatic jittering of duplicate coordinates
 - Geospatial coordinate support (Latitude/Longitude or Easting/Northing)
 - Kriging raster visualizations
