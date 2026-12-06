@@ -32,6 +32,16 @@ The app supports:
 5. Use "Run Cross-Validation" for accuracy check.
 6. Download results via buttons on the main panel.
 
+Software Screenshots:
+
+<img width="1920" height="942" alt="image" src="https://github.com/user-attachments/assets/5dc0914b-6142-474e-bd67-ce29da6bcca3" />
+
+<img width="1905" height="943" alt="image" src="https://github.com/user-attachments/assets/53c89301-b8df-4609-8e31-6c65dbacb6fc" />
+
+<img width="1271" height="941" alt="image" src="https://github.com/user-attachments/assets/6440449e-2df2-4218-a407-f9d0975905fb" />
+
+<img width="1261" height="764" alt="image" src="https://github.com/user-attachments/assets/f5029c14-8cd0-4627-911d-e0540a9ae925" />
+
 ## 🗃️ Files
 - `README.md` – Project description and usage guide.
 
