@@ -1,0 +1,31 @@
+<section id="krigalith-intro" role="dialog" aria-modal="true" aria-labelledby="krigalith-title" aria-describedby="krigalith-subtitle">
+  <div class="krigalith-fallback" aria-hidden="true"><div class="krigalith-fallback-earth"></div></div>
+  <canvas id="krigalith-earth" aria-hidden="true"></canvas>
+  <div class="krigalith-vignette" aria-hidden="true"></div>
+  <header class="krigalith-masthead">
+    <div class="krigalith-version"><span class="krigalith-version-dot" aria-hidden="true"></span>version 0.9.8</div>
+    <div class="krigalith-credits">
+      <p><span>Lead developer:</span> <strong>Yakov Aluph</strong></p>
+      <p><span>Supervisor:</span> <strong>Ashok Krishnamurthy</strong></p>
+    </div>
+  </header>
+  <div class="krigalith-hero">
+    <svg class="krigalith-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+      <path d="M24 3 43 14v20L24 45 5 34V14L24 3Z" stroke="currentColor" stroke-width="1.15"/>
+      <path d="m5 25 8-5 11 6 11-6 8 5M5 32l8-5 11 6 11-6 8 5M12 10v12m24-12v12M24 3v13l11 6M24 16l-11 6" stroke="currentColor" stroke-width="1.05"/>
+    </svg>
+    <h1 id="krigalith-title">Krigalith</h1>
+    <p id="krigalith-subtitle">Spatial Modelling &amp; Geostatistics</p>
+    <button id="krigalith-start" type="button" aria-label="Start Krigalith">
+      <span>Start</span>
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <p class="krigalith-key-hint">or press <kbd>Enter</kbd></p>
+  </div>
+  <footer class="krigalith-disclaimer">
+    This software uses mathematical and statistical methods and does not send uploaded data to AI services.
+    Local sessions compute on your computer; hosted sessions compute on the hosting server.
+    The app does not provide permanent data storage: session uploads and temporary analysis files are cleaned up when the session ends.
+    Files you download remain on your device. Map basemaps use external tile services.
+  </footer>
+</section>

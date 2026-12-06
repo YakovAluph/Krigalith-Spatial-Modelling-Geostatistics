@@ -1,0 +1,83 @@
+.krigalith-app-header{display:flex;justify-content:space-between;align-items:flex-start;gap:28px;padding:23px 5px 20px;margin-bottom:22px;border-bottom:1px solid #d7e2ea}
+.krigalith-app-brand{display:flex;align-items:center;gap:16px;min-width:0;padding-top:6px}
+.krigalith-app-logo{width:50px;height:54px;flex:0 0 50px;color:#37677d}
+#krigalith-app-title{margin:0;font:600 clamp(22px,2.05vw,30px)/1.3 "Krigalith Grotesk",Arial,sans-serif;letter-spacing:-.025em;color:#203c4e}
+#krigalith-app-title:focus-visible{outline:2px solid #367d95;outline-offset:5px;border-radius:2px}
+.krigalith-app-meta{flex:0 0 auto;min-width:258px;text-align:right;font:400 12px/1.85 "Krigalith Grotesk",Arial,sans-serif;color:#344e61}
+.krigalith-app-meta p{margin:0}
+.krigalith-app-meta p>span{color:#607587;margin-right:5px}
+.krigalith-app-meta strong{font-weight:600}
+.krigalith-app-meta .krigalith-app-version{font-size:11px;letter-spacing:.055em;color:#607587;margin-bottom:4px}
+.krigalith-night-control.shiny-input-container{width:auto!important;margin:12px 0 0}
+.krigalith-night-control .checkbox{margin:0}
+.krigalith-night-control label{display:inline-flex;align-items:center;gap:9px;padding:0;min-height:24px;font-weight:400;cursor:pointer}
+.krigalith-night-control input[type=checkbox]{appearance:none;-webkit-appearance:none;position:relative!important;float:none!important;display:inline-block;flex:0 0 36px;width:36px;height:20px;margin:0!important;border:1px solid #95a9b8;border-radius:20px;background:#c0ced8;cursor:pointer;transition:background .15s ease}
+.krigalith-night-control input[type=checkbox]::after{content:"";position:absolute;left:2px;top:2px;width:14px;height:14px;border-radius:50%;background:white;box-shadow:0 1px 3px #16344838;transition:transform .15s ease}
+.krigalith-night-control input[type=checkbox]:checked{background:#367d95;border-color:#367d95}
+.krigalith-night-control input[type=checkbox]:checked::after{transform:translateX(16px)}
+.krigalith-night-control input[type=checkbox]:focus-visible{outline:2px solid #236b89;outline-offset:4px}
+#krigalith-app .krigalith-workflow-actions{flex-wrap:wrap}
+html.krigalith-night{color-scheme:dark;background:#101a25}
+html.krigalith-night body{background:#101a25;color:#dbe5ee}
+html.krigalith-night #krigalith-app{color:#dbe5ee}
+html.krigalith-night .krigalith-app-header{border-color:#31485b}
+html.krigalith-night #krigalith-app-title{color:#edf3f8}
+html.krigalith-night #krigalith-app-title:focus-visible{outline-color:#94d4eb}
+html.krigalith-night .krigalith-app-logo{color:#9bc6d4}
+html.krigalith-night .krigalith-app-meta{color:#d9e5ee}
+html.krigalith-night .krigalith-app-meta p>span,html.krigalith-night .krigalith-app-version{color:#a6bacb}
+html.krigalith-night .krigalith-night-control input[type=checkbox]{border-color:#84bfd0;background:#367d95}
+html.krigalith-night .krigalith-night-control input[type=checkbox]:focus-visible{outline-color:#94d4eb}
+html.krigalith-night #krigalith-app .well{background:#182632;border-color:#34495c;box-shadow:none}
+html.krigalith-night #krigalith-app h2,html.krigalith-night #krigalith-app h3,html.krigalith-night #krigalith-app h4,html.krigalith-night #krigalith-app h5,html.krigalith-night #krigalith-app h6,html.krigalith-night #krigalith-app label{color:#dbe7f0}
+html.krigalith-night #krigalith-app a{color:#9bcfe9}
+html.krigalith-night #krigalith-app .help-block,html.krigalith-night #krigalith-app .text-muted,html.krigalith-night #krigalith-app .krigalith-grid-hint{color:#acbecd!important}
+html.krigalith-night #krigalith-app [style*="#a94442"],html.krigalith-night #krigalith-app .shiny-output-error{color:#ffaaaa!important}
+html.krigalith-night #krigalith-app .form-control,html.krigalith-night #krigalith-app .selectize-input,html.krigalith-night #krigalith-app .selectize-control.single .selectize-input.input-active{background:#223344!important;border-color:#486075!important;color:#e0eaf3!important;box-shadow:none}
+html.krigalith-night #krigalith-app .form-control::placeholder,html.krigalith-night #krigalith-app .selectize-input input::placeholder{color:#a9baca;opacity:1}
+html.krigalith-night #krigalith-app .selectize-input input{color:#e0eaf3!important;background:transparent!important}
+html.krigalith-night #krigalith-app .selectize-dropdown{background:#1d2d3d;border-color:#486075;color:#e0eaf3}
+html.krigalith-night #krigalith-app .selectize-dropdown .active,html.krigalith-night #krigalith-app .selectize-dropdown .selected{background:#365773;color:#f5f8fa}
+html.krigalith-night #krigalith-app .selectize-control.single .selectize-input:after{border-color:#b6c9d9 transparent transparent}
+html.krigalith-night #krigalith-app .selectize-control.single .selectize-input.dropdown-active:after{border-color:transparent transparent #b6c9d9}
+html.krigalith-night #krigalith-app input[type=checkbox],html.krigalith-night #krigalith-app input[type=radio]{accent-color:#75b8d0}
+html.krigalith-night #krigalith-app .input-group-btn .btn,html.krigalith-night #krigalith-app .btn-default:not(.btn-danger):not(.btn-custom){background:#344f65;border-color:#4e6b81;color:#f1f6fa}
+html.krigalith-night #krigalith-app .btn-custom{background:#30657e;border-color:#5c90a9;color:#fff}
+html.krigalith-night #krigalith-app .btn-custom:hover{background:#3b7895}
+html.krigalith-night #krigalith-app .btn:disabled{opacity:.55}
+html.krigalith-night #resetBtn:focus-visible,html.krigalith-night #stopAnalysis:focus-visible{outline-color:#ffb7bf}
+html.krigalith-night #krigalith-app .progress{background:#31465a}
+html.krigalith-night #krigalith-app .krigalith-analysis-progress{background:#1b2e3e;border-color:#3f5c71}
+html.krigalith-night #analysisProgressLabel,html.krigalith-night #krigalith-app .krigalith-job-message{color:#c0d6e6}
+html.krigalith-night #krigalith-app .krigalith-file-loaded{background:#183d2d;border-color:#559a70;color:#c6f0d4}
+html.krigalith-night #krigalith-app .nav-tabs{border-color:#3d5367}
+html.krigalith-night #krigalith-app .nav-tabs>li>a{color:#c2d5e4;background:transparent}
+html.krigalith-night #krigalith-app .nav-tabs>li>a:hover{background:#22364a;border-color:#3d5367}
+html.krigalith-night #krigalith-app .nav-tabs>li.active>a,html.krigalith-night #krigalith-app .nav-tabs>li.active>a:hover,html.krigalith-night #krigalith-app .nav-tabs>li.active>a:focus{background:#263b4e;color:#f1f6fa;border-color:#4b657b;border-bottom-color:#263b4e}
+html.krigalith-night #krigalith-app .shiny-plot-output{background:#182632;border-radius:4px}
+html.krigalith-night #krigalith-app .dataTables_wrapper,html.krigalith-night #krigalith-app .dataTables_info{color:#c4d4e1!important}
+html.krigalith-night #krigalith-app .dataTables_filter input,html.krigalith-night #krigalith-app .dataTables_length select{color:#e0eaf3!important;background:#223344!important;border:1px solid #486075!important;border-radius:4px}
+html.krigalith-night #krigalith-app table.dataTable{background:#182632;color:#deebf3;border-color:#3a5063}
+html.krigalith-night #krigalith-app table.dataTable thead th,html.krigalith-night #krigalith-app table.dataTable tfoot th{background:#263c50!important;color:#f0f6fa;border-color:#4b657b}
+html.krigalith-night #krigalith-app table.dataTable tbody tr,html.krigalith-night #krigalith-app table.dataTable tbody td{background:#182632!important;color:#dbe7ef!important;border-color:#354c60}
+html.krigalith-night #krigalith-app table.dataTable tbody tr:nth-child(even) td{background:#1d3040!important}
+html.krigalith-night #krigalith-app table.dataTable tbody tr:hover td{background:#2a4257!important}
+html.krigalith-night #krigalith-app .dataTables_paginate .paginate_button{background:#263d50!important;border:1px solid #49647b!important;color:#dcebf5!important;box-shadow:none!important}
+html.krigalith-night #krigalith-app .dataTables_paginate .paginate_button.current{background:#426d88!important;color:white!important}
+html.krigalith-night #krigalith-app .dataTables_paginate .paginate_button.disabled{background:#182632!important;color:#9aafbf!important;border-color:#344b60!important}
+html.krigalith-night .leaflet-container,html.krigalith-night .krigalith-map-fullscreen-host:fullscreen,html.krigalith-night .krigalith-map-expanded{background:#112231!important}
+html.krigalith-night .leaflet-control-layers,html.krigalith-night .leaflet-control .info,html.krigalith-night .leaflet-control.info,html.krigalith-night .leaflet-popup-content-wrapper,html.krigalith-night .leaflet-popup-tip{background:#1c2e3e!important;color:#d9e7f1!important;border-color:#4c657a}
+html.krigalith-night .leaflet-control-layers label,html.krigalith-night .leaflet-control .legend{color:#d9e7f1}
+html.krigalith-night .leaflet-control-layers-separator{border-color:#4c657a}
+html.krigalith-night .leaflet-bar a,html.krigalith-night .leaflet-bar button,html.krigalith-night .krigalith-fullscreen-button{background:#22394d!important;color:#e2edf5!important;border-color:#4a647a}
+html.krigalith-night .leaflet-bar a:hover,html.krigalith-night .leaflet-bar button:hover{background:#34546c!important}
+html.krigalith-night .leaflet-control-attribution{background:#182b3de8;color:#b6cbda}
+html.krigalith-night .leaflet-control-attribution a{color:#a6d3ee}
+html.krigalith-night .leaflet-popup-close-button{color:#d4e4ef!important}
+html.krigalith-night #krigalith-app .irs-line{background:#354b5e;border-color:#4c657a}
+html.krigalith-night #krigalith-app .irs-grid-text{color:#b7cbdb}
+html.krigalith-night #krigalith-app .irs-grid-pol{background:#6789a3}
+html.krigalith-night #krigalith-app .irs-min,html.krigalith-night #krigalith-app .irs-max{background:#2a4054;color:#c7d9e6}
+@media(max-width:850px){.krigalith-app-header{flex-direction:column;gap:16px;padding-top:16px}.krigalith-app-brand{padding:0}.krigalith-app-meta{align-self:flex-end;min-width:0;width:100%}.krigalith-app-logo{width:42px;height:46px;flex-basis:42px}#krigalith-app-title{font-size:24px}.krigalith-app-meta p{line-height:1.75}}
+@media(max-width:420px){.krigalith-app-brand{gap:12px}#krigalith-app-title{font-size:21px}.krigalith-app-meta{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.krigalith-night-control input[type=checkbox],.krigalith-night-control input[type=checkbox]::after{transition:none}}
