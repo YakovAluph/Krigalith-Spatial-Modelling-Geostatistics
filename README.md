@@ -14,7 +14,7 @@ The app supports:
 - Kriging raster visualizations
 - Downloadable outputs (CSV, PNG)
 - Deployable via [ShinyApps.io](https://www.shinyapps.io/) or locally on R Studio (recommended option for optimal RAM usage).
-- ShinyApp io link: (https://yakovaluph.shinyapps.io/geostatsapp/)
+- ShinyApp io link: (https://yakovaluph.shinyapps.io/krigalith/)
 
 ## 🔗 Author Information
 
@@ -35,7 +35,7 @@ The app supports:
 ## 🗃️ Files
 - `README.md` – Project description and usage guide.
 
-## 🗃️ Current App version **[0.9.8](https://github.com/YakovAluph/GeoDataScience/tree/main/Current%20Version%20(Update%200.9.7))**
+## 🗃️ Current App version **[0.9.8](https://github.com/YakovAluph/Krigalith-Spatial-Modelling-Geostatistics/tree/main/Current%20Version%20(Update%200.9.8))**
 - `global.R` – Global variables and setup.
 - `ui.R` – UI layout using `shiny`.
 - `server.R` – Server logic: data wrangling, modeling, visualization.
