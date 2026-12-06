@@ -1,4 +1,5 @@
-# Variogram & Kriging Shiny App
+# Krigalith
+Spatial Modelling & Geostatistics software
 
 ## 📌 Project Description
 
