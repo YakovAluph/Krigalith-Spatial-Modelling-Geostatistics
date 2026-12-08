@@ -1,0 +1,21 @@
+.krigalith-file-loaded{display:flex;align-items:flex-start;gap:6px;margin:8px 0 14px;padding:9px 11px;border:1px solid #418752;border-radius:4px;background:#d4edda;color:#155724;font-size:12px;line-height:1.5;overflow-wrap:anywhere}
+.krigalith-file-loaded>.fa,.krigalith-file-loaded>.fas{margin-top:2px;flex-shrink:0}
+.krigalith-file-loaded strong{font-weight:700}
+#resetBtn,#stopAnalysis{background:#dc3545;border:1px solid #c52d3c;color:#fff}
+#resetBtn:hover,#stopAnalysis:hover{background:#bb2d3b;border-color:#b02a37;color:#fff}
+#resetBtn:focus-visible,#stopAnalysis:focus-visible{outline:2px solid #9a1f2c;outline-offset:3px}
+#resetBtn .fa,#resetBtn .fas,#stopAnalysis .fa,#stopAnalysis .fas{margin-right:5px}
+.krigalith-analysis-progress{padding:12px;margin:5px 0 12px;border:1px solid #cddce3;border-radius:5px;background:#f5f9fb}
+#analysisProgressLabel{font-size:12px;line-height:1.5;margin-bottom:8px;color:#294657;overflow-wrap:anywhere}
+.krigalith-analysis-progress .progress{height:12px;margin-bottom:10px;border-radius:4px;background:#e0e8ed}
+.krigalith-analysis-progress .progress-bar{background:#18536f;min-width:2px;transition:width .15s linear}
+#stopAnalysis{display:block;width:100%;font-weight:700}
+.krigalith-job-message{font-size:12px;line-height:1.5;color:#385666;margin:4px 0 12px}
+.krigalith-map-fullscreen-host:fullscreen{width:100vw!important;height:100vh!important;background:#e9eff3}
+.krigalith-map-fullscreen-host:-webkit-full-screen{width:100vw!important;height:100vh!important;background:#e9eff3}
+.krigalith-map-expanded{position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;z-index:10050!important;background:#e9eff3}
+body.krigalith-map-fullscreen-open{overflow:hidden!important}
+.krigalith-fullscreen-button{display:flex;align-items:center;justify-content:center;width:30px;height:30px;padding:0;border:0;border-radius:2px;background:#fff;color:#263a45;cursor:pointer}
+.krigalith-fullscreen-button:hover{background:#f1f4f6}
+.krigalith-fullscreen-button:focus-visible{outline:2px solid #18536f;outline-offset:-3px}
+@media(prefers-reduced-motion:reduce){.krigalith-analysis-progress .progress-bar{transition:none}}

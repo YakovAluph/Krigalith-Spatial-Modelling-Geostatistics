@@ -45,7 +45,9 @@ Software Screenshots:
 ## 🗃️ Files
 - `README.md` – Project description and usage guide.
 
-## 🗃️ Current App version **[0.9.8](https://github.com/YakovAluph/Krigalith-Spatial-Modelling-Geostatistics/tree/main/Current%20Version%20(Update%200.9.8))**
+## 🗃️ Current Desktop App version **[0.9.8](https://github.com/YakovAluph/Krigalith-Spatial-Modelling-Geostatistics/tree/main/Current%20Version%20(Update%200.9.8))**
+
+## 🗃️ Current Shinyio App version **[0.9.8.11 Shiny Edition]()**
 - `global.R` – Global variables and setup.
 - `ui.R` – UI layout using `shiny`.
 - `server.R` – Server logic: data wrangling, modeling, visualization.

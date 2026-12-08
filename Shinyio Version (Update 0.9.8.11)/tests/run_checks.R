@@ -1,0 +1,12 @@
+# Run from the app directory: Rscript tests/run_checks.R
+files <- c("global.R", "server.R", "ui.R")
+invisible(lapply(files, parse))
+source("check_uploads.R")
+source("check_column_names.R")
+source("check_projections.R")
+source(file.path("tests", "test_geostats_engine.R"))
+source(file.path("tests", "test_analysis_jobs.R"))
+source(file.path("tests", "test_memory_admission.R"))
+source(file.path("tests", "test_plot_appearance.R"))
+source(file.path("tests", "test_prediction_batches.R"))
+cat("All available app checks passed. Launch shiny::runApp('.') for interactive checks.\n")

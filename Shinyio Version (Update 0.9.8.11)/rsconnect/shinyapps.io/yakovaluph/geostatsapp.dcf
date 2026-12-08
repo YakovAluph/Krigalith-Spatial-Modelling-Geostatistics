@@ -1,0 +1,12 @@
+name: geostatsapp
+title:
+username: yakovaluph
+account: yakovaluph
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 18331659
+bundleId: 12917481
+url: https://yakovaluph.shinyapps.io/geostatsapp/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
