@@ -1,4 +1,4 @@
-<img width="512" height="512" alt="icon" src="https://github.com/user-attachments/assets/27744df4-c95d-415f-80af-63965bd8bb33" />
+<img width="100" height="100" alt="icon" src="https://github.com/user-attachments/assets/27744df4-c95d-415f-80af-63965bd8bb33" />
 
 ## Krigalith
 Spatial Modelling & Geostatistics software
