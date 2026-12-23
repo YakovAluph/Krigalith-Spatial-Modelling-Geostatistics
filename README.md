@@ -8,7 +8,7 @@
 
 ## 📌 Project Description
 
-Krigalith helps researchers, geoscientists and students estimate values between sampling locations and assess how uncertain those estimates are. Map soil moisture across a region, compare predictions with field measurements or follow a geophysical anomaly through a series of borehole cross-sections.
+Krigalith helps researchers, ,meteorologists, geoscientists and students estimate values between sampling locations and assess how uncertain those estimates are. Atmospheric gas concentrations, map soil moisture across a region, compare predictions with field measurements or follow a geophysical anomaly through a series of borehole cross-sections.
 
 ## 🖥️ Choose an Edition
 
