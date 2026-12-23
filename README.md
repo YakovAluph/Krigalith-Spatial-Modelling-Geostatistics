@@ -186,3 +186,5 @@ The last two articles explore time-dependent interpolation and machine-learning 
 ## 🐛 Reporting Issues
 
 [Open a GitHub issue](https://github.com/YakovAluph/Krigalith-Spatial-Modelling-Geostatistics/issues) with your edition, version, operating system or browser, selected coordinates, analysis settings and steps to reproduce the problem. Use a small synthetic example and leave out confidential survey data, API keys and deployment credentials.
+
+[![YakovAluph's GitHubCard](https://githubcard.com/YakovAluph.svg?d=hM-9PPnE1JpS)](https://githubcard.com/YakovAluph/card?utm_source=github&utm_medium=readme)
