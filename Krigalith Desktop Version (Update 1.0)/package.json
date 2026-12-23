@@ -1,0 +1,97 @@
+{
+  "name": "krigalith-desktop",
+  "productName": "Krigalith",
+  "version": "1.0.0",
+  "description": "Krigalith — Spatial Modelling & Geostatistics",
+  "author": "Yakov Aluph",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test desktop/tests/*.test.cjs",
+    "build:windows": "node scripts/build-windows.cjs",
+    "prepare:runtime": "node scripts/prepare-runtime.cjs"
+  },
+  "devDependencies": {
+    "electron": "45.7.0",
+    "electron-builder": "26.18.0",
+    "extract-zip": "2.0.1",
+    "sharp": "0.34.5"
+  },
+  "build": {
+    "appId": "com.yakovaluph.krigalith",
+    "productName": "Krigalith",
+    "copyright": "Copyright © Yakov Aluph. Third-party licenses are included.",
+    "asar": true,
+    "npmRebuild": false,
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "desktop/**/*",
+      "package.json",
+      "!desktop/tests/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "app",
+        "to": "app",
+        "filter": [
+          "global.R",
+          "server.R",
+          "ui.R",
+          "LICENSES/**/*",
+          "volume/**/*",
+          "www/**/*",
+          "examples/**/*"
+        ]
+      },
+      {
+        "from": "runtime/R",
+        "to": "runtime/R"
+      },
+      {
+        "from": "runtime-manifest.json",
+        "to": "runtime-manifest.json"
+      },
+      {
+        "from": "desktop/bootstrap.R",
+        "to": "desktop/bootstrap.R"
+      },
+      {
+        "from": "build/icon.png",
+        "to": "icon.png"
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "signExecutable": false,
+      "artifactName": "Krigalith-Setup-${version}-win-x64.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Krigalith",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "deleteAppDataOnUninstall": false,
+      "runAfterFinish": true
+    }
+  }
+}

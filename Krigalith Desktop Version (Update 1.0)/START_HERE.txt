@@ -1,0 +1,42 @@
+KRIGALITH   /   SPATIAL MODELLING & GEOSTATISTICS
+Full edition 1.0.0 for Windows x64
+Lead developer — Yakov Aluph
+Supervisor — Ashok Krishnamurthy
+
+INSTALL
+
+1. Extract the whole ZIP. Close any older Krigalith window and keep your
+   previous installer. This build uses the same application identity.
+2. Run Krigalith-Setup-1.0.0-win-x64.exe and follow the prompts. The installed
+   app takes about 1 GB plus space for temporary files, projects and exports.
+   Setup is unsigned. Windows may show an unknown-publisher warning.
+3. Launch Krigalith and press Enter or Start. R and the required packages
+   are included. There is no RStudio or shinyapps.io setup.
+
+FIRST TEST   /   ABOUT 2,000 SAMPLES
+
+1. In Interpolation, choose 3D. Click Load 3D Alberta example.
+2. Once the green box reports 2,016 rows and 6 columns, click Run Analysis.
+   No map key or internet connection is needed for this example.
+3. In Kriging Prediction, drag to rotate. Raise Show values ≥ to about 31.
+   Look for a buried anomaly and a separate plume above the ground.
+4. Click Home. Try E–W section and move the slider. Switch Prediction to
+   Kriging SD. Click a grid location to read the estimate and uncertainty.
+5. Click Download full XYZ grid. The example should export 12,288 data rows
+   across 12 levels, including locations outside the survey boundary.
+6. To use your existing flat datasets, switch back to 2D.
+
+The Alberta CSV is simulated. The button loads a built-in copy and sets up
+the columns automatically. For your own files, read 3D_GUIDE.md first.
+If the computer lacks WebGL 2, use the layer and section views.
+
+VALIDATION
+
+The numerical and desktop interface checks ran on Linux. Setup and the
+Windows package contents were verified by extraction. This build still
+needs a first installation and launch on Windows. The optional Google
+panel was tested with simulated responses. Online maps require internet.
+
+If startup fails, use Help > Open startup log or the error dialog. Check the
+log for private paths and data before sharing it. For future distribution,
+share the complete installer ZIP. Krigalith.exe needs its installed files.

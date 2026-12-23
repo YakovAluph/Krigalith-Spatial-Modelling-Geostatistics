@@ -1,0 +1,98 @@
+{
+  "product": "Krigalith Full",
+  "version": "1.0.0",
+  "target": "Windows x64",
+  "date": "2026-12-21",
+  "installer": {
+    "installer": "Krigalith-Setup-1.0.0-win-x64.exe",
+    "bytes": 388054977,
+    "sha256": "0c758d441e14c133f2dcead190649de5e3f9211a601e9ace68de264033a13f2c",
+    "nsis_crc32": true,
+    "payload_bytes": 387343570,
+    "payload_sha256": "310375527edee7161e8b4854ddd0cd4b7343178611e44dc22829904d553fc1f0"
+  },
+  "bundled": {
+    "r": "4.6.2",
+    "packages": 93,
+    "electron": "45.7.0",
+    "gstat": "2.1-6",
+    "signature": "unsigned"
+  },
+  "extraction": {
+    "archive_integrity": "passed",
+    "files": 11436,
+    "asset_comparison": "passed",
+    "runtime_package_versions": "passed",
+    "pe_icon_and_version": "passed",
+    "app_and_runtime_architecture": "x64"
+  },
+  "linux_tests": {
+    "r": "4.5.0",
+    "gstat": "2.1-6",
+    "electron": "45.7.0",
+    "node_tests_passed": 5,
+    "core_r": "passed",
+    "covariance_reference": {
+      "ordinary_kriging": "independent augmented covariance solve",
+      "samples": 150,
+      "targets_at_same_xy": 2,
+      "mean_and_variance_absolute_tolerance": 1e-07,
+      "status": "passed"
+    },
+    "grouped_validation": [
+      "OK",
+      "SK",
+      "UK",
+      "IK",
+      "CK"
+    ],
+    "desktop": [
+      "example loading",
+      "3D WebGL via software rendering",
+      "layer and section fallback without WebGL 2",
+      "filters and sections",
+      "fullscreen",
+      "download",
+      "night mode",
+      "Stop and rerun",
+      "2D regression",
+      "reset",
+      "CSV upload",
+      "sea-level mode",
+      "ground-only mode"
+    ],
+    "demo": {
+      "samples": 2016,
+      "sites": 168,
+      "layers": 12,
+      "grid_rows": 12288,
+      "estimates": 10800,
+      "masked": 1488
+    },
+    "large_grid": {
+      "shape": [
+        100,
+        100,
+        41
+      ],
+      "method": "ordinary",
+      "model": "Sph",
+      "neighbours": 32,
+      "cv": false,
+      "batched_engine_seconds": 16.097,
+      "estimates": 389951,
+      "masked": 20049,
+      "failed_in_mask": 0,
+      "unbatched_comparison": "All in-mask model predictions and variances passed R all.equal comparison.",
+      "timing_scope": "Linux gsRun only. Excludes loading, display and the reference pass."
+    },
+    "google": "Simulated overlay and single elevation response plus key-free panel integration."
+  },
+  "remaining": [
+    "Native Windows installation, startup, operation and uninstall",
+    "Live Google Maps and elevation requests with an authorized key",
+    "Online 2D basemap tiles failed to load on the test network. The 2D analysis and overlay ran.",
+    "Real survey and independent domain validation before operational use."
+  ],
+  "test_environment": "The Linux UI harness used a Linux R adapter, headless software graphics, disabled Chromium sandbox and bypassed singleton locking in the test copy. The Windows release keeps sandboxing and the single-instance lock."
+}

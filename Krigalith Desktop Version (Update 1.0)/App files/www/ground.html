@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Google Maps ground check</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e7eff3;color:#0c3040;font:14px/1.5 Arial,sans-serif}
+#bar{padding:12px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+input,button{font:inherit;border:1px solid #91b1c0;border-radius:5px;padding:6px 9px}
+button{color:white;background:#175c70;cursor:pointer}
+#note,#caption{flex-basis:100%}#map{height:350px;background:#c9dce4}#note{font-weight:bold}
+</style>
+</head>
+<body>
+<div id="bar">
+<label for="key">Google Maps API key</label><input id="key" type="password" autocomplete="off" spellcheck="false">
+<button id="load" disabled>Connect</button><button id="home" hidden>Home</button>
+<span id="caption"></span><span id="note" role="status">Your key is used only in this map frame. Close it to clear the view.</span>
+</div><div id="map" hidden></div>
+<script src="ground.js"></script>
+</body></html>

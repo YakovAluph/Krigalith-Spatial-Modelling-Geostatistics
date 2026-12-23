@@ -1,0 +1,9 @@
+node_modules/
+runtime/
+dist/
+.build-tmp/
+.runtime-downloads/
+*.log
+.Rhistory
+.RData
+rsconnect/
