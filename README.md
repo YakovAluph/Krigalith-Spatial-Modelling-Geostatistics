@@ -18,7 +18,7 @@ The app supports:
 - Downloadable outputs (CSV, PNG, GeoTIFF)
 - Deployable via [ShinyApps.io](https://www.shinyapps.io/) or locally on R Studio (recommended option for optimal RAM usage).
 - ShinyApp io link: (https://yakovaluph.shinyapps.io/krigalith/)
-- Installable Software Version **[1.0]()**
+- Installable Software Version **[1.0](https://github.com/YakovAluph/Krigalith-Spatial-Modelling-Geostatistics/releases/tag/Krigalith_Version_1.0)**
 
 ## 🔗 Author Information
 
