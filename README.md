@@ -49,7 +49,7 @@ Software Screenshots:
 ## 🗃️ Files
 - `README.md` – Project description and usage guide.
 
-## 🗃️ Current Desktop R-Code App version **[1.0](https://github.com/YakovAluph/Krigalith-Spatial-Modelling-Geostatistics/tree/main/Current%20Version%20(Update%200.9.8))**
+## 🗃️ Current Desktop R-Code App version **[1.0](https://github.com/YakovAluph/Krigalith-Spatial-Modelling-Geostatistics/tree/main/Krigalith%20Desktop%20Version%20(Update%201.0))**
 
 ## 🗃️ Current Shinyio App version **[0.9.8.11 Shiny Edition](https://github.com/YakovAluph/Krigalith-Spatial-Modelling-Geostatistics/tree/main/Shinyio%20Version%20(Update%200.9.8.11))**
 - `global.R` – Global variables and setup.
