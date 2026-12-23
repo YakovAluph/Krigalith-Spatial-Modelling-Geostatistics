@@ -1,3 +1,4 @@
+<img width="512" height="512" alt="icon" src="https://github.com/user-attachments/assets/27744df4-c95d-415f-80af-63965bd8bb33" />
 # Krigalith
 Spatial Modelling & Geostatistics software
 
@@ -12,9 +13,11 @@ The app supports:
 - Automatic jittering of duplicate coordinates
 - Geospatial coordinate support (Latitude/Longitude or Easting/Northing)
 - Kriging raster visualizations
-- Downloadable outputs (CSV, PNG)
+- 3D spatial Kirging rendering and Pedictions
+- Downloadable outputs (CSV, PNG, GeoTIFF)
 - Deployable via [ShinyApps.io](https://www.shinyapps.io/) or locally on R Studio (recommended option for optimal RAM usage).
 - ShinyApp io link: (https://yakovaluph.shinyapps.io/krigalith/)
+- Installable Software Version **[1.0]()**
 
 ## 🔗 Author Information
 
@@ -45,7 +48,7 @@ Software Screenshots:
 ## 🗃️ Files
 - `README.md` – Project description and usage guide.
 
-## 🗃️ Current Desktop App version **[0.9.8](https://github.com/YakovAluph/Krigalith-Spatial-Modelling-Geostatistics/tree/main/Current%20Version%20(Update%200.9.8))**
+## 🗃️ Current Desktop R-Code App version **[1.0](https://github.com/YakovAluph/Krigalith-Spatial-Modelling-Geostatistics/tree/main/Current%20Version%20(Update%200.9.8))**
 
 ## 🗃️ Current Shinyio App version **[0.9.8.11 Shiny Edition](https://github.com/YakovAluph/Krigalith-Spatial-Modelling-Geostatistics/tree/main/Shinyio%20Version%20(Update%200.9.8.11))**
 - `global.R` – Global variables and setup.
