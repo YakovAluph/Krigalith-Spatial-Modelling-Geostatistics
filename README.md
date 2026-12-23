@@ -121,7 +121,7 @@ Krigalith uses distances in all three dimensions to predict underground, at the 
 
 <img width="1271" height="941" alt="Observed versus predicted values and residual Q–Q plot" src="https://github.com/user-attachments/assets/6440449e-2df2-4218-a407-f9d0975905fb" />
 
-<img width="1905" height="943" alt="Upload and modelling controls in night mode" src="https://github.com/user-attachments/assets/53c89301-b8df-4609-8e31-6c65dbacb6fc" />
+<img width="1320" height="890" alt="Krigalith_1_0_1_Night_Mode" src="https://github.com/user-attachments/assets/cdc85709-30b7-4b07-9771-5186f75b09a7" />
 
 <img width="1920" height="942" alt="Earlier Krigalith title screen showing Earth" src="https://github.com/user-attachments/assets/5dc0914b-6142-474e-bd67-ce29da6bcca3" />
 
