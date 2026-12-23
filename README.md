@@ -113,7 +113,7 @@ Krigalith uses distances in all three dimensions to predict underground, at the 
 **3D rendered prediction of gold deposists with drill hole data publicized from the Thalanga Australian Gold mine.**
 <img width="3000" height="2000" alt="image" src="https://github.com/user-attachments/assets/8f4fc532-c339-4b26-a5d4-7ff4311c80e2" />
 
-**2D kriging preditcions of crete ground water data sourced from Professor Ashok Krishnamurthy.**
+**2D kriging predictions of Crete ground water data sourced from Professor Ashok Krishnamurthy.**
 <img width="1261" height="764" alt="2D kriging surface with observed samples and map controls" src="https://github.com/user-attachments/assets/f5029c14-8cd0-4627-911d-e0540a9ae925" />
 
 <details>
