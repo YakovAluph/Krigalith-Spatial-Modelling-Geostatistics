@@ -12,7 +12,7 @@ Krigalith helps researchers, ,meteorologists, geoscientists and students estimat
 
 ## 🖥️ Choose an Edition
 
-| Feature | Shiny Edition 0.9.8.11 | Desktop Full 1.0.0 |
+| Feature | Shiny Edition 0.9.8.11 | Desktop Full 1.0.1 |
 | --- | --- | --- |
 | Platform | Web browser | Windows x64 |
 | Processing | Hosted on [shinyapps.io](https://www.shinyapps.io/) | Local computer |
