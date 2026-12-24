@@ -4,7 +4,7 @@
 
 **Spatial Modelling & Geostatistics**
 
-[Open the 2D web app](https://yakovaluph.shinyapps.io/krigalith/) · [Download Desktop 1.0 for Windows](https://github.com/YakovAluph/Krigalith-Spatial-Modelling-Geostatistics/releases/tag/Krigalith_Version_1.0) · [Browse sample data](./www_Sample%20Data/) · [Read the 3D guide](./Krigalith%20Desktop%20Version%20%28Update%201.0%29/3D_GUIDE.md)
+[Open the 2D web app](https://yakovaluph.shinyapps.io/krigalith/) · [Download Desktop 1.0.1 for Windows](https://github.com/YakovAluph/Krigalith-Spatial-Modelling-Geostatistics/releases/tag/Krigalith_Version_1.0.1) · [Browse sample data](./www_Sample%20Data/) · [Read the 3D guide](./Krigalith%20Desktop%20Version%20%28Update%201.0%29/3D_GUIDE.md)
 
 ## 📌 Project Description
 
