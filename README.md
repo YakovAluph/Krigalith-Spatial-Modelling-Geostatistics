@@ -129,7 +129,7 @@ Krigalith uses distances in all three dimensions to predict underground, at the 
 
 ## 🗃️ Project Files
 
-[Desktop source code · 1.0](https://github.com/YakovAluph/Krigalith-Spatial-Modelling-Geostatistics/tree/main/Krigalith%20Desktop%20Version%20(Update%201.0)) · [Shiny source code · 0.9.8.11](https://github.com/YakovAluph/Krigalith-Spatial-Modelling-Geostatistics/tree/main/Krigalith%20Shinyio%20Version%20(Update%200.9.8.11))
+[Desktop source code · 1.0.1](https://github.com/YakovAluph/Krigalith-Spatial-Modelling-Geostatistics/tree/main/Krigalith%20Desktop%20Version%20(Update%201.0.1)) · [Shiny source code · 0.9.8.11](https://github.com/YakovAluph/Krigalith-Spatial-Modelling-Geostatistics/tree/main/Krigalith%20Shinyio%20Version%20(Update%200.9.8.11))
 
 | File or folder | Purpose |
 | --- | --- |
