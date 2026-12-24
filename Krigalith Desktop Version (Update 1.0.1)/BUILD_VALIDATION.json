@@ -1,0 +1,80 @@
+{
+  "product": "Krigalith Full",
+  "version": "1.0.1",
+  "target": "Windows x64",
+  "date": "2026-12-23",
+  "source_repository": "https://github.com/YakovAluph/Krigalith-Spatial-Modelling-Geostatistics",
+  "base_repository_commit": "462f3c82aed978984e39adb57808911d0db92dd9",
+  "installer": {
+    "installer": "Krigalith-Setup-1.0.1-win-x64.exe",
+    "bytes": 388150120,
+    "sha256": "8f815df24594b9b0007c35b87350c9045d3994c8c5e8829223398d39ce81a823",
+    "nsis_crc32": true,
+    "payload_bytes": 387438713,
+    "payload_sha256": "e9d266d916ff746e470fb5b2495f0b7f56c1616d566699c162eb42da2960106c"
+  },
+  "bundled": {
+    "r": "4.6.2",
+    "packages": 93,
+    "electron": "45.7.0",
+    "gstat": "2.1-6",
+    "signature": "unsigned"
+  },
+  "extraction": {
+    "files": 11439,
+    "runtime_files": 11340,
+    "application_files": 20,
+    "runtime_package_versions": "passed",
+    "asset_comparison": "passed",
+    "app_runtime_and_helper_architecture": "x64",
+    "archive_integrity": "passed",
+    "pe_icon_and_version": "passed",
+    "helper_sha256": "efb83eb0a7a029c11488697cd207992d26bea182d3261cd600eb959b030c4720"
+  },
+  "linux_tests": {
+    "r": "4.5.0",
+    "electron": "45.7.0",
+    "gstat": "2.1-6",
+    "node_tests_passed": 9,
+    "core_r": "passed",
+    "grouped_validation": [
+      "OK",
+      "SK",
+      "UK",
+      "IK",
+      "CK"
+    ],
+    "native_aggregation": "C tests passed for process grouping, multiple engines and adapters, missing data, zero, invalid samples and clamping.",
+    "monitoring": "Live Linux CPU and RAM, unavailable GPU fallback, simulated helper stream and monitor start/stop tests.",
+    "desktop": [
+      "File menu and Enter",
+      "View toggle",
+      "2,016-row 3D Alberta example",
+      "Resume during a run",
+      "3D section and slider through fullscreen and Resume",
+      "Night mode",
+      "Stop and switch to 2D",
+      "2D kriging, map fullscreen and Resume",
+      "Reset"
+    ],
+    "demo": {
+      "samples": 2016,
+      "estimates": 10800,
+      "dimensions": [
+        32,
+        32,
+        12
+      ],
+      "model": "Spherical"
+    },
+    "google": "Simulated overlay and single elevation request. No Google API key was used."
+  },
+  "remaining": [
+    "Online map tiles did not load on the test network. The local 2D kriging overlay and map controls worked.",
+    "Native Windows installation, upgrade, launch, shutdown and removal",
+    "Live Windows GPU engine readings with a supported driver",
+    "Live online maps and Google elevation requests",
+    "Independent validation with field data"
+  ],
+  "test_environment": "The Linux desktop tests used a Linux R adapter, software graphics, disabled Chromium sandbox and bypassed singleton locking in a temporary test copy. The Windows release keeps sandboxing and the single-instance lock."
+}

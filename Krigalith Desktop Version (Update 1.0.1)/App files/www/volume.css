@@ -1,0 +1,67 @@
+.v3-modes .shiny-options-group{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border-radius:8px;background:#dbe6eb}
+.v3-modes .radio-inline{margin:0!important;padding:0!important}
+.v3-modes .radio-inline input{position:absolute;opacity:0}
+.v3-modes .radio-inline span{display:block;border-radius:5px;text-align:center;padding:8px;font-weight:600;color:#325565}
+.v3-modes .radio-inline input:checked+span{color:white;background:#18536f;box-shadow:0 1px 3px #10233838}
+.v3-modes input:focus-visible+span{outline:2px solid #31b399}
+.v3-config{padding:14px 14px 4px;margin:12px 0 18px;border-radius:8px;background:#fff;border:1px solid #cbdce3}
+.v3-demo{width:100%;white-space:normal}
+.v3-split{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+#vCount{font-size:13px;color:#226b78;margin:0 0 16px}
+.krigalith-night .v3-config,.krigalith-night .v3-modes .shiny-options-group{background:#0e1c28;border-color:#314857}
+.krigalith-night .v3-modes .radio-inline span,.krigalith-night #vCount{color:#9cd9df}
+.v3-welcome,.v3-shell{margin:16px 0;border:1px solid #244055;border-radius:12px;background:#0b1927;color:#c6dae3;overflow:hidden;font:14px/1.45 "Krigalith Grotesk",Arial,sans-serif}
+.v3-welcome{padding:38px;background:linear-gradient(118deg,#102335,#174755)}
+.v3-welcome small,.v3-eyebrow{font-size:11px;letter-spacing:.15em;font-weight:600;color:#82ded3}
+.v3-welcome h2{color:white;margin:10px 0 18px}
+.v3-welcome p{max-width:585px}
+.v3-shell{position:relative;scroll-margin-top:16px}
+.v3-shell:empty{min-height:40px}
+.v3-empty{padding:22px}
+.v3-shell:fullscreen{border:0;border-radius:0;overflow:auto;display:flex;flex-direction:column;margin:0}
+.v3-shell:fullscreen .v3-stage{flex:1;min-height:330px}
+.v3-top,.v3-toolbar,.v3-bottom,.v3-options,.v3-ramp,.v3-units,.v3-read,.v3-google summary{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.v3-top,.v3-bottom,.v3-toolbar,.v3-read{padding:14px 18px}
+.v3-top,.v3-toolbar,.v3-read{justify-content:space-between}
+.v3-top{background:#11283a;border-bottom:1px solid #274051}
+.v3-title{font-size:19px;color:#f4fbff;font-weight:600;overflow-wrap:anywhere}
+.v3-stats{font-size:12px;font-variant-numeric:tabular-nums;color:#aac7d4}
+.v3-shell button,.v3-shell select,.v3-google input{font:500 13px/1.35 "Krigalith Grotesk",Arial,sans-serif;padding:7px 10px;color:#d9ecf3;background:#172f43;border:1px solid #34526a;border-radius:5px;cursor:pointer}
+.v3-shell button:hover,.v3-shell select:hover{border-color:#70c8c7}
+.v3-shell button:focus-visible,.v3-shell select:focus-visible{outline:2px solid #70c8c7}
+.v3-shell .v3-on{background:#74d3c9;color:#0c2f38;border-color:#74d3c9;font-weight:600}
+.v3-shell button:disabled{opacity:.5;cursor:default}
+.v3-toolbar{padding-block:10px;border-bottom:1px solid #243d4e}
+.v3-options{gap:6px}
+.v3-stage{position:relative;height:clamp(375px,50vh,680px);background:radial-gradient(ellipse at 48% 54%,#18354c,#091623 82%);isolation:isolate}
+.v3-stage canvas{width:100%;height:100%;display:block;cursor:grab;touch-action:none}
+.v3-stage canvas:active{cursor:grabbing}
+.v3-help,.v3-axes,.v3-tag{position:absolute;pointer-events:none;font-size:11px;color:#b2cad7;text-shadow:0 1px 5px #000}
+.v3-help{bottom:12px;left:16px}
+.v3-tag{top:13px;left:16px;color:#97e9de}
+.v3-axes{font-weight:600;color:white;padding:3px 5px;background:#0a18259e;border-radius:4px;transform:translate(-50%,-50%)}
+.v3-legend{font-size:12px;display:flex;flex-direction:column;gap:4px;min-width:158px}
+.v3-ramp{gap:7px;font-size:11px}
+.v3-scale{min-width:75px;flex:1;height:7px;border-radius:8px}
+.v3-bottom{display:grid;gap:12px 22px;grid-template-columns:minmax(155px,1fr) minmax(120px,.72fr) auto;border-top:1px solid #233c50}
+.v3-shell label{font-weight:400;font-size:13px;color:#d3e3eb;display:flex;align-items:center;gap:6px;margin:0}
+.v3-shell input[type=range],.v3-shell input[type=checkbox]{margin:0;accent-color:#64c7ba;cursor:pointer}
+.v3-shell input[type=range]{width:100%}
+.v3-shell [hidden]{display:none!important}
+.v3-units{justify-content:space-between;font-size:12px;margin-bottom:6px}
+.v3-units strong{color:#7edfd1}
+.v3-read{background:#102535;border-top:1px solid #284253;font-size:12px;line-height:1.6;font-variant-numeric:tabular-nums}
+.v3-read strong{color:#a3f2e6}
+.v3-note{margin:0;padding:9px 18px;border-top:1px solid #3f4938;color:#ffda99;background:#352e21;font-size:12px}
+.v3-google{margin:0;border-top:1px solid #294255;padding:12px 18px;font-size:13px}
+.v3-google summary{color:#94dfec;cursor:pointer;font-weight:600}
+.v3-google summary:before{content:"+"}.v3-google[open] summary:before{content:"−"}
+.v3-google p{margin:10px 0;max-width:75ch}
+.v3-google iframe{display:block;width:100%;height:490px;border:0;border-radius:7px;margin:12px 0}
+.v3-google a{color:#a8d6ff;text-decoration:underline}
+.v3-bottom:has(.v3-filter[hidden]){grid-template-columns:1fr auto}
+.v3-shell:fullscreen .v3-stage{min-height:270px}
+@media(max-width:1150px){.v3-bottom,.v3-bottom:has(.v3-filter[hidden]){grid-template-columns:1fr 1fr}.v3-bottom .v3-options{grid-column:1/-1}.v3-top,.v3-bottom,.v3-toolbar,.v3-read{padding:10px 12px}.v3-options{flex-wrap:wrap}}
+
+/* The results tabset is rebuilt on upload and removed on Reset. */
+#krigalith-app:has(#dimension input[value="3D"]:checked) #resultsTabs li:has(> a[data-value="Voronoi Diagram"]){display:none}

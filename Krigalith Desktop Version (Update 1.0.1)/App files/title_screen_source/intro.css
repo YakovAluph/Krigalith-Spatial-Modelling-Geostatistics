@@ -1,0 +1,58 @@
+@font-face{font-family:Krigalith Grotesk;src:url("__FONT_400__") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:Krigalith Grotesk;src:url("__FONT_600__") format("truetype");font-weight:600;font-style:normal;font-display:swap}
+body.krigalith-intro-open{overflow:hidden!important;background:#02060e}
+#krigalith-app[aria-hidden="true"]{display:none!important}
+#krigalith-intro{position:fixed;inset:0;z-index:10000;overflow:hidden;isolation:isolate;background:#02060e;color:#f1f4f5;font-family:"Krigalith Grotesk","Bahnschrift","Arial",sans-serif;-webkit-font-smoothing:antialiased;opacity:1;transition:opacity .55s ease,visibility .55s ease;min-height:480px}
+#krigalith-intro *{box-sizing:border-box}
+#krigalith-intro.is-leaving{opacity:0;visibility:hidden;pointer-events:none}
+#krigalith-intro .krigalith-masthead{position:absolute;z-index:3;inset:0 0 auto;display:flex;justify-content:space-between;align-items:flex-start;padding:35px 43px;gap:24px}
+#krigalith-intro .krigalith-version{display:flex;align-items:center;gap:10px;white-space:nowrap;font:400 12px/1.6 "Krigalith Grotesk",sans-serif;letter-spacing:.07em;color:#9eacb8}
+#krigalith-intro .krigalith-version-dot{width:5px;height:5px;border-radius:50%;background:#73b0c7;box-shadow:0 0 9px #73b0c740}
+#krigalith-intro .krigalith-credits{text-align:right;font-size:12px;line-height:1.85;letter-spacing:.015em}
+#krigalith-intro .krigalith-credits p{margin:0}
+#krigalith-intro .krigalith-credits span{color:#80909f;margin-right:6px}
+#krigalith-intro .krigalith-credits strong{font-weight:400;color:#c4cdd4}
+#krigalith-intro .krigalith-hero{position:absolute;z-index:4;top:18.5%;left:50%;transform:translateX(-50%);width:calc(100% - 36px);max-width:900px;text-align:center;display:flex;align-items:center;flex-direction:column}
+#krigalith-intro .krigalith-mark{width:42px;height:42px;color:#8eb5c2;margin-bottom:26px;opacity:.9}
+#krigalith-intro h1{margin:0;color:#edf2f4;font-size:clamp(72px,8.5vw,122px);font-weight:600;line-height:1.08;letter-spacing:-.055em;text-shadow:0 2px 40px #0009}
+#krigalith-intro #krigalith-subtitle{font-size:clamp(15px,1.5vw,19px);font-weight:400;font-style:italic;line-height:1.5;letter-spacing:.035em;color:#a2b4c1;margin:17px 0 0;text-shadow:0 2px 20px #000}
+#krigalith-intro #krigalith-start{display:flex;align-items:center;justify-content:center;gap:30px;min-width:176px;min-height:52px;padding:14px 24px;margin-top:35px;cursor:pointer;appearance:none;background:linear-gradient(130deg,#f1f6f7,#d2e2e9);border:1px solid #effaffb3;border-radius:5px;box-shadow:0 4px 28px #8bb8d015;font:600 15px/1.3 "Krigalith Grotesk",sans-serif;letter-spacing:.04em;color:#142b3a;transition:background .2s,box-shadow .2s,transform .2s}
+#krigalith-intro #krigalith-start svg{width:20px;height:20px}
+#krigalith-intro #krigalith-start:hover{background:#fff;box-shadow:0 0 32px #87c4e82b;transform:translateY(-2px)}
+#krigalith-intro #krigalith-start:focus-visible{outline:2px solid #8bccf3;outline-offset:6px}
+#krigalith-intro .krigalith-key-hint{font:400 11px/1.7 "Krigalith Grotesk",sans-serif;letter-spacing:.04em;color:#788b9c;margin:16px 0 0;text-shadow:0 1px 8px #02060e}
+#krigalith-intro kbd{font:inherit;padding:2px 6px;margin-left:3px;color:#a3b4c1;background:#b2d2e70c;border:1px solid #a9c6da29;border-radius:3px;box-shadow:none}
+#krigalith-earth{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;opacity:0;transition:opacity 1.2s ease}
+#krigalith-intro.globe-ready #krigalith-earth{opacity:1}
+#krigalith-intro .krigalith-vignette{position:absolute;z-index:2;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 38%,transparent 40%,#02060e38 100%),linear-gradient(to bottom,transparent 85%,#02060e30)}
+#krigalith-intro .krigalith-fallback{position:absolute;inset:0;background-color:#02060e;background-image:radial-gradient(1px 1px at 18% 22%,#bcd9f8 90%,transparent),radial-gradient(1px 1px at 65% 12%,#9dbbd8 90%,transparent),radial-gradient(1px 1px at 91% 40%,#8294ba 90%,transparent);background-size:283px 227px,317px 263px,199px 193px}
+#krigalith-intro .krigalith-fallback-earth{position:absolute;top:62%;left:50%;transform:translateX(-50%);width:132vw;height:132vw;border-radius:50%;background-image:linear-gradient(135deg,#08132066,#02040df2),url("__EARTH_DAY__");background-size:100% 100%,200% 100%;background-repeat:no-repeat,repeat-x;box-shadow:0 -2px 12px #7cc9ff91,0 -12px 45px #1260a83d;animation:krigalith-css-spin 240s linear infinite}
+@keyframes krigalith-css-spin{from{background-position:0 0,0 0}to{background-position:0 0,-200% 0}}
+@media(max-width:600px){
+ #krigalith-intro .krigalith-masthead{padding:23px 20px;gap:12px}
+ #krigalith-intro .krigalith-version{font-size:9px;gap:7px;letter-spacing:.02em}
+ #krigalith-intro .krigalith-credits{font-size:9px;line-height:1.9}
+ #krigalith-intro .krigalith-credits span{margin-right:3px}
+ #krigalith-intro .krigalith-hero{top:max(150px,18%)}
+ #krigalith-intro h1{font-size:clamp(58px,16vw,86px)}
+ #krigalith-intro .krigalith-mark{width:34px;height:34px;margin-bottom:24px}
+ #krigalith-intro #krigalith-subtitle{font-size:12px;letter-spacing:.025em;margin-top:15px}
+ #krigalith-intro #krigalith-start{margin-top:32px;min-width:165px;min-height:50px;font-size:14px}
+ #krigalith-intro .krigalith-fallback-earth{top:60%;width:200vw;height:200vw}
+}
+@media(max-height:620px) and (min-width:601px){
+ #krigalith-intro .krigalith-hero{top:20%}
+ #krigalith-intro .krigalith-mark{display:none}
+ #krigalith-intro h1{font-size:76px}
+ #krigalith-intro #krigalith-start{margin-top:24px}
+ #krigalith-intro #krigalith-subtitle{font-size:16px;margin-top:12px}
+}
+@media(prefers-reduced-motion:reduce){
+ #krigalith-intro,#krigalith-earth,#krigalith-intro #krigalith-start{transition:none}
+ #krigalith-intro .krigalith-fallback-earth{animation:none}
+}
+#krigalith-intro .krigalith-disclaimer{position:absolute;z-index:4;bottom:20px;left:50%;transform:translateX(-50%);width:calc(100% - 64px);max-width:1040px;padding:10px 14px;border-radius:4px;color:#c2ced6;background:#02060e96;text-align:center;font:400 11px/1.5 "Krigalith Grotesk",sans-serif;letter-spacing:.01em;text-shadow:0 1px 5px #000}
+@media(max-width:600px){#krigalith-intro .krigalith-disclaimer{width:calc(100% - 32px);bottom:14px;padding:9px 10px;font-size:9.5px;line-height:1.5}}
+@media(max-height:500px) and (max-width:600px){#krigalith-intro .krigalith-hero{top:85px}#krigalith-intro .krigalith-mark{display:none}#krigalith-intro h1{font-size:48px}#krigalith-intro #krigalith-start{margin-top:18px}#krigalith-intro .krigalith-key-hint{margin-top:9px}#krigalith-intro .krigalith-disclaimer{font-size:8px;line-height:1.4;bottom:7px}}
+@media(max-height:500px) and (min-width:601px){#krigalith-intro .krigalith-hero{top:68px}#krigalith-intro h1{font-size:52px}#krigalith-intro #krigalith-subtitle{font-size:12px;margin-top:8px}#krigalith-intro #krigalith-start{min-height:42px;margin-top:16px;padding:10px 20px;font-size:13px}#krigalith-intro .krigalith-key-hint{margin-top:7px}#krigalith-intro .krigalith-disclaimer{bottom:8px;padding:8px 10px;font-size:10px;line-height:1.4}}
+@media(max-height:500px){#krigalith-intro{min-height:0}}
